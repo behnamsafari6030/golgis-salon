@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* تنظیمات پایه */
+body {
+    font-family: "IRANSans", sans-serif;
+    margin: 0;
+    background: #ffeaf4;
+    color: #444;
+}
+
+/* هدر */
+.top-header {
+    text-align: center;
+    padding: 20px 10px;
+
+}
+
+.logo {
+    width: 120px;
+    max-width: 40%;
+}
+
+/* بنر */
+.banner {
+    width: 100%;
+    height: 400px;
+    background-image: url('https://i.imgur.com/pL10VEK.jpeg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.banner-text {
+    position: absolute;
+    bottom: 25px;
+    right: 20px;
+    background: rgba(255,255,255,0.75);
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #e6007e;
+}
+
+/* بخش‌های سفید */
+.about, .services, .booking {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* خدمات */
+.service-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.service-box div {
+    background: #ffe1f4;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* فرم رزرو */
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    
+}
+
+#bookingForm button {
+    padding: 15px;
+    background: #ff4fa6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* فوتر */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background: #ffb5dd;
+    font-size: 14px;
+}
+
+/* ------------------------- */
+/*       ریسپانسیو          */
+/* ------------------------- */
+
+/* موبایل کوچک */
+@media (max-width: 480px) {
+    .banner {
+        height: 280px;
+    }
+    .banner-text {
+        font-size: 20px;
+        padding: 10px 15px;
+    }
+    h2 {
+        font-size: 22px;
+    }
+}
+
+/* تبلت */
+@media (max-width: 768px) {
+    .banner {
+        height: 330px;
+    }
+    .banner-text {
+        font-size: 24px;
+    }
+}
+
+/* دسکتاپ بزرگ */
+@media (min-width: 1200px) {
+    .banner {
+        height: 480px;
+        border-radius: 25px;
+    }
+    .banner-text {
+        font-size: 34px;
+        padding: 20px 40px;
+    }
+}
